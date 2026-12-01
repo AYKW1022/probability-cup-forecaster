@@ -4,6 +4,8 @@ I built this to turn a football schedule and a set of match questions into **one
 
 My original entry in the 2026 Jump Trading Probability Cup finished **26th of 4,009 globally**, with **4,599.72 Relative Brier Points** across **1,194 settled forecasts**. That was my live, manually reviewed entry. This repository implements the workflow I used and gives me a way to replay it against simpler baselines. [SportsPredict leaderboard](https://play.sportspredict.com/probability-events/aa5572ec-5930-4d99-b06b-f8966333d172/leaderboard) · [Performance summary](https://play.sportspredict.com/probability-events/aa5572ec-5930-4d99-b06b-f8966333d172/performance-summary)
 
+[My Cup results and all 1,194 predictions by match](docs/results.md)
+
 ## Run it
 
 From the repository root, use Python 3.11 or later. The example runs offline with the standard library.
@@ -29,7 +31,7 @@ Open `runs/demo/report.md` for the match cards or `runs/demo/forecasts.csv` for 
 4. **Check the estimates against each other.** I read large disagreements as a cue to check the sources. Verified research can join the model estimate. Low- and medium-confidence estimates move 60% and 30% of the way back toward the market, respectively. A gap of 20 percentage points or more sends the question to review. A manual override includes a reason and keeps the earlier estimates in the audit.
 5. **Refresh when the lineups land.** The latest card catches changes in starting chances and expected minutes. Every run has its own output folder so I can compare the pre-lineup estimate with the one I was willing to use.
 
-My Spain–Argentina final card is a good example of step 4. I kept **35%** for an early goal after the first-goal market implied 32.3% through minute 20 and the next time band brought the estimate to 35% through minute 22. A separate AI review had put it at 44%. The final was my best Cup match, at **+255.57 RBP** across 20 forecasts.
+For Spain–Argentina, I put **35%** on my pre-lineup card for a goal before the first hydration break. The first-goal market implied 32.3% through minute 20, and the next time band brought the estimate to 35% through minute 22. A separate AI review put it at 44%. I submitted **36%**, which earned **+15.95 RBP** when it settled No. The final was my best Cup match at **+255.57 RBP** across 20 forecasts. [My final match card](docs/results.md#match-104)
 
 ## Use it for a real schedule
 
