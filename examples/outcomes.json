@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "question_id": "nb-win",
+      "outcome": 1,
+      "field_brier": 0.27
+    },
+    {
+      "question_id": "nb-goals",
+      "outcome": 0,
+      "field_brier": 0.29
+    },
+    {
+      "question_id": "nb-first-goal",
+      "outcome": 0,
+      "field_brier": 0.21
+    },
+    {
+      "question_id": "nb-shots",
+      "outcome": 1,
+      "field_brier": 0.39
+    },
+    {
+      "question_id": "nb-player",
+      "outcome": 0,
+      "field_brier": 0.38
+    },
+    {
+      "question_id": "ew-corners",
+      "outcome": 1,
+      "field_brier": 0.3
+    },
+    {
+      "question_id": "ew-before",
+      "outcome": 1,
+      "field_brier": 0.31
+    },
+    {
+      "question_id": "ew-advance",
+      "outcome": 0,
+      "field_brier": 0.22
+    },
+    {
+      "question_id": "ew-btts",
+      "outcome": 1,
+      "field_brier": 0.34
+    },
+    {
+      "question_id": "or-player",
+      "outcome": 1,
+      "field_brier": 0.29
+    },
+    {
+      "question_id": "or-penalty",
+      "outcome": 0,
+      "field_brier": 0.13
+    },
+    {
+      "question_id": "or-cards",
+      "outcome": 1,
+      "field_brier": 0.31
+    }
+  ]
+}

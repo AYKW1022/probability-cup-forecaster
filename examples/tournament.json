@@ -1,0 +1,513 @@
+{
+  "fixtures": [
+    {
+      "id": "northbridge-seabrook",
+      "home": "Northbridge",
+      "away": "Seabrook",
+      "kickoff": "2026-07-01T19:00:00Z",
+      "stage": "knockout"
+    },
+    {
+      "id": "eastfield-westport",
+      "home": "Eastfield",
+      "away": "Westport",
+      "kickoff": "2026-07-02T19:00:00Z",
+      "stage": "knockout"
+    },
+    {
+      "id": "oakvale-redford",
+      "home": "Oakvale",
+      "away": "Redford",
+      "kickoff": "2026-07-03T19:00:00Z",
+      "stage": "final"
+    },
+    {
+      "id": "fairview-glenwood",
+      "home": "Fairview",
+      "away": "Glenwood",
+      "kickoff": "2026-07-04T19:00:00Z",
+      "stage": "group"
+    }
+  ],
+  "questions": [
+    {
+      "id": "nb-win",
+      "fixture_id": "northbridge-seabrook",
+      "text": "Will Northbridge win in regulation?",
+      "kind": "match_result",
+      "category": "Match Outcome",
+      "outcome": "home"
+    },
+    {
+      "id": "nb-goals",
+      "fixture_id": "northbridge-seabrook",
+      "text": "Will there be at least three goals in regulation?",
+      "kind": "total_goals",
+      "category": "Goals & Scoring",
+      "threshold": 3
+    },
+    {
+      "id": "nb-first-goal",
+      "fixture_id": "northbridge-seabrook",
+      "text": "Will there be a goal before the first hydration break (minute 22)?",
+      "kind": "first_goal_before",
+      "category": "Goals & Scoring",
+      "end_minute": 22
+    },
+    {
+      "id": "nb-shots",
+      "fixture_id": "northbridge-seabrook",
+      "text": "Will there be at least 20 shots on and off target, excluding blocks?",
+      "kind": "count",
+      "category": "Set Pieces & Possessions",
+      "event": "shots",
+      "side": "total",
+      "threshold": 20,
+      "include_blocked": false
+    },
+    {
+      "id": "nb-player",
+      "fixture_id": "northbridge-seabrook",
+      "text": "Will Northbridge player 9 record a shot on target?",
+      "kind": "player_count",
+      "category": "Goals & Scoring",
+      "event": "shots_on_target",
+      "player_id": "nb-9",
+      "threshold": 1
+    },
+    {
+      "id": "nb-review",
+      "fixture_id": "northbridge-seabrook",
+      "text": "Will the referee use VAR? The question board leaves monitor visits unspecified.",
+      "kind": "binary",
+      "category": "Cards & Discipline",
+      "settlement": "ambiguous"
+    },
+    {
+      "id": "ew-corners",
+      "fixture_id": "eastfield-westport",
+      "text": "Will Eastfield have at least five corners in regulation?",
+      "kind": "count",
+      "category": "Set Pieces & Possessions",
+      "event": "corners",
+      "side": "home",
+      "threshold": 5
+    },
+    {
+      "id": "ew-before",
+      "fixture_id": "eastfield-westport",
+      "text": "Will a card be shown before the first goal?",
+      "kind": "first_event",
+      "category": "Cards & Discipline",
+      "event": "cards",
+      "other_event": "goals"
+    },
+    {
+      "id": "ew-advance",
+      "fixture_id": "eastfield-westport",
+      "text": "Will Westport advance, including extra time and penalties?",
+      "kind": "advance",
+      "category": "Match Outcome",
+      "side": "away"
+    },
+    {
+      "id": "ew-btts",
+      "fixture_id": "eastfield-westport",
+      "text": "Will both teams score in regulation?",
+      "kind": "both_teams_score",
+      "category": "Goals & Scoring"
+    },
+    {
+      "id": "or-player",
+      "fixture_id": "oakvale-redford",
+      "text": "Will Redford player 11 record at least two shots on target?",
+      "kind": "player_count",
+      "category": "Goals & Scoring",
+      "event": "shots_on_target",
+      "player_id": "or-11",
+      "threshold": 2
+    },
+    {
+      "id": "or-penalty",
+      "fixture_id": "oakvale-redford",
+      "text": "Will there be at least one penalty goal in regulation?",
+      "kind": "binary",
+      "category": "Goals & Scoring"
+    },
+    {
+      "id": "or-cards",
+      "fixture_id": "oakvale-redford",
+      "text": "Will both teams receive at least one card in regulation?",
+      "kind": "both_teams_count",
+      "category": "Cards & Discipline",
+      "event": "cards",
+      "threshold": 1
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "nb-preview",
+      "fixture_id": "northbridge-seabrook",
+      "as_of": "2026-07-01T16:00:00Z",
+      "stage": "pre_lineup",
+      "markets": [
+        {
+          "question_id": "nb-win",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "home": 1.88,
+            "draw": 3.85,
+            "away": 4.3
+          },
+          "market_key": "match_result",
+          "outcome": "home"
+        },
+        {
+          "question_id": "nb-win",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example sportsbook B",
+          "prices": {
+            "home": 1.92,
+            "draw": 3.7,
+            "away": 4.2
+          },
+          "market_key": "match_result",
+          "outcome": "home"
+        },
+        {
+          "question_id": "nb-goals",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "over": 1.95,
+            "under": 1.98
+          },
+          "market_key": "total_goals_2_5",
+          "outcome": "over"
+        },
+        {
+          "question_id": "nb-first-goal",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example timing market",
+          "prices": {
+            "0–10": 7.3,
+            "10–20": 5.8,
+            "20–30": 6.2,
+            "30–45": 5.9,
+            "45–90": 3.1,
+            "no goal": 13.9
+          },
+          "relation": "timing",
+          "bands": {
+            "0–10": [
+              0,
+              10
+            ],
+            "10–20": [
+              10,
+              20
+            ],
+            "20–30": [
+              20,
+              30
+            ],
+            "30–45": [
+              30,
+              45
+            ],
+            "45–90": [
+              45,
+              90
+            ],
+            "no goal": null
+          },
+          "exhaustive": true
+        }
+      ],
+      "model": {
+        "goal_rates": {
+          "home": 1.58,
+          "away": 1.06,
+          "first_half_share": 0.44
+        },
+        "dixon_coles_rho": -0.08,
+        "team_counts": {
+          "shots": {
+            "home": 14.4,
+            "away": 10,
+            "dispersion": 13
+          },
+          "shots_unblocked": {
+            "home": 10.8,
+            "away": 8.3,
+            "dispersion": 13
+          }
+        },
+        "player_rates": {
+          "nb-9": {
+            "start_probability": 0.76,
+            "starter_minutes": 78,
+            "bench_minutes": 19,
+            "events_per90": {
+              "shots_on_target": 1.36
+            }
+          }
+        }
+      },
+      "research": [
+        {
+          "question_id": "nb-first-goal",
+          "reviewer": "separate-review",
+          "as_of": "2026-07-01T16:00:00Z",
+          "probability": 0.44,
+          "rationale": "Used the 30-minute goal rate as the starting point.",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "nb-lineups",
+      "fixture_id": "northbridge-seabrook",
+      "as_of": "2026-07-01T18:18:00Z",
+      "stage": "lineups",
+      "markets": [
+        {
+          "question_id": "nb-win",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "home": 1.88,
+            "draw": 3.85,
+            "away": 4.3
+          },
+          "market_key": "match_result",
+          "outcome": "home"
+        },
+        {
+          "question_id": "nb-win",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example sportsbook B",
+          "prices": {
+            "home": 1.92,
+            "draw": 3.7,
+            "away": 4.2
+          },
+          "market_key": "match_result",
+          "outcome": "home"
+        },
+        {
+          "question_id": "nb-goals",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "over": 1.95,
+            "under": 1.98
+          },
+          "market_key": "total_goals_2_5",
+          "outcome": "over"
+        },
+        {
+          "question_id": "nb-first-goal",
+          "as_of": "2026-07-01T16:00:00Z",
+          "source": "Example timing market",
+          "prices": {
+            "0–10": 7.3,
+            "10–20": 5.8,
+            "20–30": 6.2,
+            "30–45": 5.9,
+            "45–90": 3.1,
+            "no goal": 13.9
+          },
+          "relation": "timing",
+          "bands": {
+            "0–10": [
+              0,
+              10
+            ],
+            "10–20": [
+              10,
+              20
+            ],
+            "20–30": [
+              20,
+              30
+            ],
+            "30–45": [
+              30,
+              45
+            ],
+            "45–90": [
+              45,
+              90
+            ],
+            "no goal": null
+          },
+          "exhaustive": true
+        },
+        {
+          "question_id": "nb-win",
+          "as_of": "2026-07-01T18:18:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "home": 1.85,
+            "draw": 3.8,
+            "away": 4.5
+          },
+          "market_key": "match_result",
+          "outcome": "home"
+        }
+      ],
+      "model": {
+        "goal_rates": {
+          "home": 1.58,
+          "away": 1.06,
+          "first_half_share": 0.44
+        },
+        "dixon_coles_rho": -0.08,
+        "team_counts": {
+          "shots": {
+            "home": 14.4,
+            "away": 10,
+            "dispersion": 13
+          },
+          "shots_unblocked": {
+            "home": 10.8,
+            "away": 8.3,
+            "dispersion": 13
+          }
+        },
+        "player_rates": {
+          "nb-9": {
+            "start_probability": 0.76,
+            "starter_minutes": 78,
+            "bench_minutes": 19,
+            "events_per90": {
+              "shots_on_target": 1.36
+            }
+          }
+        },
+        "lineups": {
+          "nb-9": "bench"
+        }
+      },
+      "research": [
+        {
+          "question_id": "nb-first-goal",
+          "reviewer": "separate-review",
+          "as_of": "2026-07-01T16:00:00Z",
+          "probability": 0.44,
+          "rationale": "Used the 30-minute goal rate as the starting point.",
+          "verified": false
+        },
+        {
+          "question_id": "nb-shots",
+          "reviewer": "match-log-review",
+          "as_of": "2026-07-01T18:18:00Z",
+          "probability": 0.42,
+          "rationale": "Used on-target plus off-target attempts, omitting blocks from the historical match logs.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ew-lineups",
+      "fixture_id": "eastfield-westport",
+      "as_of": "2026-07-02T18:10:00Z",
+      "stage": "lineups",
+      "markets": [
+        {
+          "question_id": "ew-corners",
+          "as_of": "2026-07-02T18:10:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "over": 1.92,
+            "under": 1.94
+          },
+          "relation": "adjacent",
+          "threshold": 6,
+          "dispersion": 8
+        },
+        {
+          "question_id": "ew-btts",
+          "as_of": "2026-07-02T18:10:00Z",
+          "source": "Example sportsbook A",
+          "prices": {
+            "yes": 2.08,
+            "no": 1.77
+          }
+        }
+      ],
+      "model": {
+        "goal_rates": {
+          "home": 1.45,
+          "away": 1.18
+        },
+        "penalty_home_win": 0.51,
+        "team_counts": {
+          "corners": {
+            "home": 5.1,
+            "away": 4.2,
+            "dispersion": 8
+          },
+          "cards": {
+            "home": 2,
+            "away": 2.2,
+            "dispersion": 10
+          }
+        },
+        "event_rates": {
+          "cards": 4.2
+        }
+      },
+      "research": []
+    },
+    {
+      "id": "or-lineups",
+      "fixture_id": "oakvale-redford",
+      "as_of": "2026-07-03T18:15:00Z",
+      "stage": "lineups",
+      "markets": [
+        {
+          "question_id": "or-player",
+          "as_of": "2026-07-03T18:15:00Z",
+          "source": "Example sportsbook B",
+          "prices": {
+            "yes": 2.7,
+            "no": 1.51
+          }
+        }
+      ],
+      "model": {
+        "elo": {
+          "home": 1600,
+          "away": 1580
+        },
+        "base_rates": {
+          "or-penalty": 0.21
+        },
+        "team_counts": {
+          "cards": {
+            "home": 2.35,
+            "away": 2.15,
+            "dispersion": 9
+          }
+        },
+        "player_rates": {
+          "or-11": {
+            "start_probability": 0.83,
+            "starter_minutes": 81,
+            "bench_minutes": 18,
+            "events_per90": {
+              "shots_on_target": 1.9
+            }
+          }
+        },
+        "lineups": {
+          "or-11": "starting"
+        }
+      },
+      "research": []
+    }
+  ]
+}

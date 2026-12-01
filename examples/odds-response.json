@@ -1,0 +1,52 @@
+[
+  {
+    "id": "provider-or",
+    "sport_key": "soccer_example",
+    "commence_time": "2026-07-03T19:00:00Z",
+    "home_team": "Oakvale",
+    "away_team": "Redford",
+    "bookmakers": [
+      {
+        "key": "example",
+        "title": "Example sportsbook A",
+        "last_update": "2026-07-03T18:30:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-07-03T18:30:00Z",
+            "outcomes": [
+              {
+                "name": "Oakvale",
+                "price": 2.1
+              },
+              {
+                "name": "Draw",
+                "price": 3.3
+              },
+              {
+                "name": "Redford",
+                "price": 3.48
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-07-03T18:30:00Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 2.04,
+                "point": 2.5
+              },
+              {
+                "name": "Under",
+                "price": 1.88,
+                "point": 2.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

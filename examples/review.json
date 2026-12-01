@@ -1,0 +1,10 @@
+[
+  {
+    "question_id": "nb-first-goal",
+    "reviewer": "timing-market-check",
+    "as_of": "2026-07-01T18:25:00Z",
+    "probability": 0.36,
+    "rationale": "Rechecked the underlying first-goal time band against minute 22.",
+    "verified": true
+  }
+]

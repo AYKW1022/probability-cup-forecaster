@@ -1,0 +1,26 @@
+name: Test the forecaster
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Run the example
+        run: |
+          python -m cup_forecast forecast --input examples/tournament.json --all --out runs/forecast
+          python -m cup_forecast replay --input examples/tournament.json --all --outcomes examples/outcomes.json
